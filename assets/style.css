@@ -1183,3 +1183,31 @@ h3 { font-size: 21px; }
   .pricing-foot { flex-direction: column; align-items: stretch; }
   .pricing-foot .cta .btn { flex: 1 1 auto; }
 }
+
+.pricing-custom .addon-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 10px 0;
+  font-size: 14.5px;
+  color: var(--ink);
+}
+.pricing-custom .addon-row + .addon-row { border-top: 1px solid var(--line); }
+.pricing-custom .addon-price {
+  flex-shrink: 0;
+  text-align: right;
+  font-weight: 800;
+  color: var(--primary-ink);
+  white-space: nowrap;
+}
+.pricing-custom .addon-price small {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+@media (max-width: 760px) {
+  .pricing-custom .addon-row { flex-direction: column; gap: 4px; }
+  .pricing-custom .addon-price { text-align: left; }
+}
