@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plansoft.org — system planowania zajęć i rezerwacji zasobów</title>
-<meta name="description" content="Plansoft.org — profesjonalne narzędzie do ręcznego układania rozkładów zajęć, rezerwacji sal i zasobów dla uczelni. Zero konfliktów, wielu planistów, integracja z USOS i Bazus.">
+<meta name="description" content="Plansoft.org — profesjonalne narzędzie do ręcznego układania rozkładów zajęć, rezerwacji sal i zasobów dla uczelni. Zero konfliktów, wielu planistów, integracja z USOS i Bazus. Instalacja na serwerach Uczelni, licencja wieczysta.">
 <link rel="canonical" href="https://plansoft.org/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://plansoft.org/">
@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=5">
+<link rel="stylesheet" href="assets/style.css?v=6">
 </head>
 <body>
 
@@ -35,6 +35,7 @@
       <a href="#home">Informacje</a>
       <a href="#faq">FAQ</a>
       <a href="#wdrozenie">Wdrożenie</a>
+      <a href="#cennik">Cennik</a>
       <a href="#pobierz">Pobierz</a>
       <a href="#referencje">Referencje</a>
       <a href="#kontakt">Kontakt</a>
@@ -75,6 +76,7 @@
           <div><strong>15+</strong><span>uczelni i wydziałów w Polsce</span></div>
           <div><strong>24/7</strong><span>wsparcie i pomoc techniczna</span></div>
           <div><strong>0</strong><span>konfliktów sal i terminów</span></div>
+          <div><strong>100%</strong><span><a href="#bezpieczenstwo" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">danych na serwerach Uczelni</a></span></div>
         </div>
       </div>
 
@@ -207,6 +209,74 @@
     </div>
   </section>
 
+  <!-- ============ BEZPIECZEŃSTWO (ON-PREMISE) ============ -->
+  <section class="section security" id="bezpieczenstwo">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow on-dark">Bezpieczeństwo danych</span>
+        <h2>Państwa dane pozostają u Państwa</h2>
+        <p>Plansoft.org nie jest usługą chmurową. System instalujemy w infrastrukturze Uczelni, a pełną kontrolę nad nim
+          sprawuje Uczelnia.</p>
+      </div>
+
+      <div class="security-layout">
+        <div class="security-lead">
+          <div class="shield">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><rect x="9" y="10.5" width="6" height="5" rx="1"/><path d="M10.3 10.5V9a1.7 1.7 0 013.4 0v1.5"/></svg>
+          </div>
+          <h3>Instalacja na serwerach Uczelni <span style="white-space:nowrap">(on&#8209;premise)</span></h3>
+          <p>Aplikacja i baza danych Oracle pracują na sprzęcie Uczelni. Rozkłady zajęć oraz dane wykładowców, grup i sal
+            nie są przesyłane do chmury ani przechowywane w infrastrukturze dostawcy.</p>
+          <p>Taki model ułatwia spełnienie wymagań RODO i wewnętrznych polityk bezpieczeństwa — dane osobowe nie są
+            powierzane zewnętrznemu dostawcy usług chmurowych.</p>
+          <div class="deploy-compare">
+            <div class="them"><strong>Typowe rozwiązanie SaaS</strong>dane na serwerach dostawcy, dostęp przez internet, zależność od abonamentu</div>
+            <div class="us"><strong>Plansoft.org</strong>dane w Państwa sieci, dostęp na zasadach Uczelni, licencja wieczysta</div>
+          </div>
+        </div>
+
+        <div class="security-grid">
+          <div class="sec-item">
+            <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></span>
+            <h4>Pełna kontrola dostępu</h4>
+            <p>Uczelnia decyduje, kto i z jakiej sieci korzysta z systemu, a także czy i kiedy udostępnić go na potrzeby wsparcia technicznego.</p>
+          </div>
+          <div class="sec-item">
+            <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M16 11l2 2 3.5-3.5"/></svg></span>
+            <h4>Uprawnienia planistów</h4>
+            <p>Każdy planista pracuje tylko na przydzielonych mu zasobach — wybranych wykładowcach, grupach i salach.</p>
+          </div>
+          <div class="sec-item">
+            <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 8v4l3 2"/><path d="M3.5 12a8.5 8.5 0 101.7-5.1"/><path d="M3 4v4h4"/></svg></span>
+            <h4>Pełna historia zmian</h4>
+            <p>Każda zmiana w rozkładzie jest zapisywana wraz z informacją, kto i kiedy ją wprowadził — z możliwością jej cofnięcia.</p>
+          </div>
+          <div class="sec-item">
+            <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13"/><path d="M9 13l2 2 4-4"/></svg></span>
+            <h4>Kopie zapasowe i aktualizacje</h4>
+            <p>Codzienna kopia bezpieczeństwa w Państwa infrastrukturze, zgodnie z polityką Uczelni. Aktualizacje instalowane są w uzgodnionym terminie.</p>
+          </div>
+          <div class="sec-item">
+            <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+            <h4>Otwarta, udokumentowana baza</h4>
+            <p>Jawna struktura tabel i API — dane są zawsze dostępne dla Uczelni i łatwe do integracji z innymi systemami.</p>
+          </div>
+          <div class="sec-item">
+            <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 11V7a5 5 0 019.6-2"/><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M12 15v2"/></svg></span>
+            <h4>Niezależność od dostawcy</h4>
+            <p>Licencja wieczysta: system działa także po zakończeniu okresu wsparcia, bez abonamentu i bez ryzyka utraty dostępu do danych.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="security-note">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg>
+        <span>Plansoft.org od lat pracuje m.in. w <strong>Wojskowej Akademii Technicznej</strong> i <strong>Akademii Marynarki
+          Wojennej</strong> — uczelniach o szczególnie wysokich wymaganiach w zakresie bezpieczeństwa informacji.</span>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ W SKRÓCIE / MINDMAP ============ -->
   <section class="section" id="skrocie">
     <div class="container">
@@ -264,6 +334,7 @@
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Nieograniczona liczba wykładowców, grup i zasobów</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Program objęty roczną gwarancją</li>
           </ul>
+          <a href="#cennik" class="more-link">Zobacz cennik →</a>
         </div>
         <div class="info-box">
           <h3>Pakiet wsparcia</h3>
@@ -287,8 +358,79 @@
     </div>
   </section>
 
+  <!-- ============ CENNIK ============ -->
+  <section class="section" id="cennik">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Cennik</span>
+        <h2>Przejrzyste ceny. Licencja na zawsze.</h2>
+        <p>Płacą Państwo jednorazowo za licencję wieczystą — bez abonamentu. Licencji wymagają tylko aktywni planiści;
+          osoby, które jedynie przeglądają rozkłady, korzystają z nich bez opłat.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <span class="tier">Licencja wieczysta</span>
+          <h3>Pierwszy planista</h3>
+          <div class="amount"><strong>5&nbsp;880&nbsp;zł</strong><span>netto</span></div>
+          <p class="per">jednorazowo, bez opłat subskrypcyjnych</p>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Pełna funkcjonalność systemu</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Nieograniczona liczba wykładowców, grup i sal</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Instalacja na serwerach Uczelni</li>
+          </ul>
+        </div>
+
+        <div class="price-card featured">
+          <span class="ribbon">Dla zespołu planistów</span>
+          <span class="tier">Licencja wieczysta</span>
+          <h3>Drugi i każdy kolejny planista</h3>
+          <div class="amount"><strong>2&nbsp;415&nbsp;zł</strong><span>netto</span></div>
+          <p class="per">jednorazowo, za każdego planistę</p>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Wspólna pula zasobów dla wszystkich planistów</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Zmiany widoczne dla innych natychmiast</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Bezpieczna praca wielu osób jednocześnie</li>
+          </ul>
+        </div>
+
+        <div class="price-card included">
+          <span class="tier">W cenie licencji</span>
+          <h3>Wdrożenie i pierwszy rok wsparcia</h3>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Instalacja oprogramowania i import danych z plików Excel <span class="free">0&nbsp;zł</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Wsparcie techniczne przez pierwszy rok <span class="free">0&nbsp;zł</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Niewielkie zmiany w oprogramowaniu w ciągu pierwszego roku <span class="free">0&nbsp;zł</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Automatyczna publikacja rozkładów na stronie Uczelni (HTML) <span class="free">0&nbsp;zł</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Automatyczna publikacja w kalendarzach elektronicznych Google <span class="free">0&nbsp;zł</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pricing-extra">
+        <div class="pricing-example">
+          <h4>Przykład: zespół trzech planistów</h4>
+          <p>Licencja dla pierwszego planisty oraz dwóch kolejnych, z wdrożeniem i rocznym wsparciem w cenie.</p>
+          <div class="calc">5&nbsp;880&nbsp;zł + 2&nbsp;×&nbsp;2&nbsp;415&nbsp;zł = <strong>10&nbsp;710&nbsp;zł netto</strong></div>
+        </div>
+        <div class="pricing-custom">
+          <h4>Wyceniane indywidualnie</h4>
+          <p>Integracja z innymi systemami Uczelni, np. USOS lub Bazus — wycenę przygotowujemy po analizie potrzeb.</p>
+        </div>
+      </div>
+
+      <div class="pricing-foot">
+        <span>Ceny netto — należy doliczyć podatek VAT. System współpracuje z bezpłatną bazą danych Oracle XE, więc nie trzeba kupować licencji bazy danych.</span>
+        <div class="cta">
+          <a href="#kontakt" class="btn btn-outline">Zapytaj o wersję demo</a>
+          <a href="#kontakt" class="btn btn-primary">Poproś o ofertę</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ POBIERZ ============ -->
-  <section class="section" id="pobierz">
+  <section class="section soft" id="pobierz">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Pobierz</span>
@@ -356,7 +498,7 @@
   </section>
 
   <!-- ============ REFERENCJE ============ -->
-  <section class="section soft" id="referencje">
+  <section class="section" id="referencje">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Referencje</span>
@@ -428,7 +570,7 @@
   </section>
 
   <!-- ============ FAQ ============ -->
-  <section class="section" id="faq">
+  <section class="section soft" id="faq">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Informacje / FAQ</span>
@@ -446,6 +588,14 @@
           <p>Tak. Program można użyć do planowania zarówno rozkładów zajęć, jak również do rezerwowania sal wykładowych, ciągów klimatyzacyjnych, innych zasobów, do planowania dyżurów nauczycielskich, ale także do planowania np. służb, patroli, absencji. W programie możemy tworzyć nowe formy rezerwacji (np. absencja), a dla zasobów można definiować atrybuty opisujące te zasoby (np. rozmiar dysku twardego wypożyczanego laptopa).</p>
         </details>
         <details class="faq-item">
+          <summary>Czy Plansoft.org jest rozwiązaniem chmurowym? <span class="plus">+</span></summary>
+          <p>Nie. System instalujemy na serwerze lub komputerze Uczelni z systemem Windows, a dane przechowywane są w bazie danych Oracle w infrastrukturze Uczelni — to Uczelnia ma nad nimi pełną kontrolę. W przypadku niewielkich wdrożeń program może pracować na komputerze planisty. Więcej w sekcji <a href="#bezpieczenstwo" style="color:var(--primary-ink);text-decoration:underline;">Bezpieczeństwo danych</a>.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Czy trzeba kupić licencję bazy danych Oracle? <span class="plus">+</span></summary>
+          <p>Nie. Plansoft.org współpracuje z bezpłatną wersją bazy danych Oracle (Oracle Database XE), więc nie ma potrzeby zakupu komercyjnej licencji. Ceny programu znajdą Państwo w <a href="#cennik" style="color:var(--primary-ink);text-decoration:underline;">cenniku</a>.</p>
+        </details>
+        <details class="faq-item">
           <summary>Czy program sam układa rozkłady zajęć? <span class="plus">+</span></summary>
           <p>Nie. Baza danych Plansoft.org może zostać zasilona przez inny system — struktura tabel Plansoft.org jest jawna, stosunkowo prosta i udokumentowana.</p>
         </details>
@@ -458,7 +608,7 @@
   </section>
 
   <!-- ============ KONTAKT ============ -->
-  <section class="section soft" id="kontakt">
+  <section class="section" id="kontakt">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Kontakt</span>
@@ -536,7 +686,9 @@
           <ul>
             <li><a href="#home">Informacje</a></li>
             <li><a href="#faq">FAQ</a></li>
+            <li><a href="#bezpieczenstwo">Bezpieczeństwo</a></li>
             <li><a href="#wdrozenie">Wdrożenie</a></li>
+            <li><a href="#cennik">Cennik</a></li>
           </ul>
         </div>
         <div>
